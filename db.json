@@ -1,0 +1,32 @@
+{
+  "recipes": [
+    {
+      "id": "1",
+      "title": "Spaghetti Bolognese",
+      "ingredients": "Spaghetti, beef, tomato sauce",
+      "category": "Italian",
+      "dateAdded": "2026-02-25"
+    },
+    {
+      "id": "2",
+      "title": "Veggie Salad",
+      "ingredients": "Lettuce, tomato, cucumber",
+      "category": "Healthy",
+      "dateAdded": "2026-02-24"
+    },
+    {
+      "id": "d81d",
+      "title": "pizza",
+      "ingredients": "special sauces,cheese",
+      "category": "Italy special",
+      "dateAdded": "2026-02-25"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123"
+    }
+  ]
+}
